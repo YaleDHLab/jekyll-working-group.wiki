@@ -1,4 +1,6 @@
-# For Macports
+# Install `rbenv`
+
+## For Macports
 
 https://trac.macports.org/wiki/howto/RubyOnRails
 
@@ -8,7 +10,8 @@ RUBY_CONFIGURE_OPTS=--with-openssl-dir=/opt/local/include/openssl rbenv install 
 # ^^ wait a long time
 ```
 
-# With Homebrew
+## With Homebrew
+
 install homebrew
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
