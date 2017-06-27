@@ -6,7 +6,7 @@ https://trac.macports.org/wiki/howto/RubyOnRails
 
 ```
 sudo port install rbenv ruby-build
-RUBY_CONFIGURE_OPTS=--with-openssl-dir=/opt/local/include/openssl rbenv install 2.4.1
+RUBY_CONFIGURE_OPTS="--with-openssl-dir=/opt/local" rbenv install -v 2.4.1
 # ^^ wait a long time
 ```
 
