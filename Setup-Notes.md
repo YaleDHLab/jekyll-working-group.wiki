@@ -8,5 +8,36 @@ RUBY_CONFIGURE_OPTS=--with-openssl-dir=/opt/local/include/openssl rbenv install 
 # ^^ wait a long time
 ```
 
-# For Homebrew
-https://github.com/rbenv/rbenv#homebrew-on-mac-os-x
+# With Homebrew
+install homebrew
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+
+install rbenv
+```
+brew install rbenv
+rbenv init
+source ~/.bash_profile
+```
+
+initialize local repository using rbenv 2.4.1
+```
+rbenv install 2.4.1
+rbenv local 2.4.1
+```
+
+install jekyll
+```
+gem install jekyll
+```
+
+start new jekyll project
+```
+jekyll new PROJECT_NAME
+```
+
+create a new jekyll theme
+```
+jekyll new-theme THEME_NAME
+```
