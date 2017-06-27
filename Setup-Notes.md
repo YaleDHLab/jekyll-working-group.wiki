@@ -21,6 +21,7 @@ rbenv init
 source ~/.bash_profile
 ```
 
+# Once you have `rbenv` via Macports or Homebrew
 initialize local repository using rbenv 2.4.1
 ```
 rbenv install 2.4.1
