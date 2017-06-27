@@ -2,6 +2,7 @@
 
 ## For Macports
 
+Assuming Macports is already installed ...
 https://trac.macports.org/wiki/howto/RubyOnRails
 
 ```
