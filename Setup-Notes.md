@@ -41,6 +41,18 @@ start new jekyll project
 jekyll new PROJECT_NAME
 ```
 
+change directories into that project
+
+install bundles
+```
+bundle install
+```
+
+run server
+```
+jekyll serve
+```
+
 create a new jekyll theme
 ```
 jekyll new-theme THEME_NAME
