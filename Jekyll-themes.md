@@ -9,3 +9,7 @@ http://themes.jekyllrc.org/
 http://jekyllthemes.org/
 
 https://jekyllthemes.io/ (free and pay-for options)
+
+https://github.com/jekyll/jekyll/wiki/Themes
+
+https://github.com/jekyll/jekyll/wiki/Sites
