@@ -8,7 +8,9 @@ http://themes.jekyllrc.org/
 ## Other
 http://jekyllthemes.org/
 
-https://jekyllthemes.io/ (free and pay-for options)
+https://jekyllthemes.io/ (free and $ options)
+
+https://themeforest.net/category/static-site-generators/jekyll?_ga=2.72449179.925276792.1499275310-104026235.1499275310 ($ options)
 
 https://github.com/jekyll/jekyll/wiki/Themes
 
