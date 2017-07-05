@@ -7,3 +7,5 @@ http://themes.jekyllrc.org/
 
 ## Other
 http://jekyllthemes.org/
+
+https://jekyllthemes.io/ (free and pay-for options)
