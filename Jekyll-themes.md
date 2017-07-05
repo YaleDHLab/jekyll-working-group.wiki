@@ -3,4 +3,5 @@
 ## Ruby-based themes
 https://rubygems.org/search?utf8=%E2%9C%93&query=jekyll-theme
 
+## Other
 http://jekyllthemes.org/
