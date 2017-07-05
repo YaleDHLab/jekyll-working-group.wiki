@@ -49,7 +49,7 @@ jekyll new PROJECT_NAME
 
 change into project directory
 ```
-cd YOUR_DIRECTORY_PATH
+cd PROJECT_NAME
 ```
 
 install bundles
