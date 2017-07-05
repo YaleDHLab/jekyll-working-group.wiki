@@ -2,9 +2,9 @@
 
 ##Getting Started
 
-https://learn.cloudcannon.com/
-
 http://programminghistorian.org/lessons/building-static-sites-with-jekyll-github-pages
+
+https://learn.cloudcannon.com/
 
 https://www.lynda.com/search?q=jekyll
 
