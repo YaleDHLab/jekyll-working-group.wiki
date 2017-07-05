@@ -62,6 +62,8 @@ run server
 jekyll serve
 ```
 
+(Use ctrl+C on a Mac to kill the server, or open a new tab or window in your shell environment in order to do the next thing.)
+
 create a new jekyll theme
 ```
 jekyll new-theme THEME_NAME
