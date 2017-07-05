@@ -37,6 +37,11 @@ install jekyll
 gem install jekyll
 ```
 
+_You may need to install `bundler` declaratively_
+```
+gem install bundler
+```
+
 start new jekyll project
 ```
 jekyll new PROJECT_NAME
