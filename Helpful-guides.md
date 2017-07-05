@@ -1,6 +1,6 @@
 # Jekyll Tutorials
 
-##Getting Started
+## Getting Started
 
 http://programminghistorian.org/lessons/building-static-sites-with-jekyll-github-pages
 
