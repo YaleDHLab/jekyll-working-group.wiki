@@ -8,7 +8,7 @@ Welcome to the jekyll-working-group wiki!
 4) built up bare bones styling and a bare bones layout
 5) DL-ed data to data-driven content
 
-## To-Do
-1) Create a collection with several elements from an animal
+## Plan for next time
+1) Create a collection with several elements from the animal data
 2) Render from the collection
 3) Make each animal "card" link to its own animal page
