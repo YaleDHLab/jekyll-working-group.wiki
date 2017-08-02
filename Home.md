@@ -1,4 +1,10 @@
 Welcome to the jekyll-working-group wiki!
+# Fri Jul 28 2017
+
+1) took the theme we created last week and experimented with additional customizations (sample code will be posted here)
+
+## Plan for next time
+1) Make each animal "card" link to its own animal page
 
 # Tue Jul 18 2017
 
